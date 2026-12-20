@@ -17,5 +17,5 @@
 
 ## 更新与发布
 本仓库为静态站点输出目录，由本机 `muse-prompts` Skill 维护与同步：
-- 增量同步上游并发布：`python3 ~/.gemini/config/skills/muse-prompts/scripts/deploy_pages.py --sync`
-- 仅重建本地改动并发布：`python3 ~/.gemini/config/skills/muse-prompts/scripts/deploy_pages.py --rebuild`
+- 增量同步上游并发布：`python3 ~/.gemini/config/plugins/ai-creator-kit/skills/muse-prompts/scripts/deploy_pages.py --sync`
+- 仅重建本地改动并发布：`python3 ~/.gemini/config/plugins/ai-creator-kit/skills/muse-prompts/scripts/deploy_pages.py --rebuild`
